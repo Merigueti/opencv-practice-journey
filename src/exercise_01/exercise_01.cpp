@@ -3,7 +3,7 @@
 
 int main() {
     // Lê uma imagem RGB (BGR internamente no OpenCV)
-    cv::Mat image = cv::imread("image.jpg");
+    cv::Mat image = cv::imread("image.png");
 
     // Verifica se a imagem foi carregada corretamente
     if (image.empty()) {
