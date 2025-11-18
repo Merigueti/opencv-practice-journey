@@ -1,0 +1,3 @@
+# exercise 11
+
+- Open a color image with a white background and a centered black square, convert it to grayscale, and view the input image. Create a static matrix with the same dimensions as the input image (see the image properties in Windows), take each pixel from the image and place it in the matrix you created. Calculate the coordinates (xc, yc) that represent the centroid of this square. Try to paint or mark it on the image for visualization. Xc will be the average of all the x coordinates that are part of the square, and yc is the average of the y coordinates of the square. The coordinates of the square are identified by the black tone (value 0). Create this input image in Paint.
